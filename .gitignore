@@ -1,0 +1,4 @@
+.cai-venv/
+.env
+cai_workspace/
+logs/
